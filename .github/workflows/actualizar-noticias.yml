@@ -1,12 +1,11 @@
 name: Actualizar noticias
 
-# Se ejecuta solo en GitHub (nada de cron en el móvil).
+# Actualización a las 07:00 y 15:00 en España. GitHub puede retrasar los cron
+# varias horas, así se lanza cada hora y un guardia con hora local asegura
+# que se haga una sola vez por franja, aunque el disparo llegue tarde.
 on:
   schedule:
-    # 06:00 y 15:00 en España. GitHub solo entiende UTC: se programan los cuatro
-    # horarios UTC posibles (invierno/verano) y un guardia filtra la hora local.
-    # GitHub puede retrasar un poco la ejecución; para forzarla usa el botón manual.
-    - cron: '0 4,5,13,14 * * *'
+    - cron: '0 * * * *'
   # Botón "Run workflow" en la pestaña Actions, para actualizar cuando quieras.
   workflow_dispatch:
 
@@ -38,17 +37,55 @@ jobs:
           pip install -r requirements.txt
 
       - name: Descargar noticias y generar archivos
+        id: descargar
+        env:
+          EVENTO: ${{ github.event_name }}
         run: |
-          HORA=$(TZ=Europe/Madrid date +%H)
-          EVENTO="${{ github.event_name }}"
-          if [ "$EVENTO" != "workflow_dispatch" ] && [ "$HORA" != "06" ] && [ "$HORA" != "15" ]; then
-            echo "Son las $HORA en España: no es hora de actualizar, se omite."
+          # Ventanas de actualización en hora de España: desde las 07:00 y desde las 15:00.
+          # Si el cron llega tarde, se actualiza igual en cuanto entre en una franja.
+          HORA_LOCAL=$(TZ=Europe/Madrid date +%H)
+          OBJETIVO=""
+          if [ "$HORA_LOCAL" -ge 7 ] && [ "$HORA_LOCAL" -lt 15 ]; then
+            OBJETIVO=$(TZ=Europe/Madrid date -d "$(TZ=Europe/Madrid date +%F) 07:00" +%s)
+          elif [ "$HORA_LOCAL" -ge 15 ]; then
+            OBJETIVO=$(TZ=Europe/Madrid date -d "$(TZ=Europe/Madrid date +%F) 15:00" +%s)
+          fi
+          DECISION=$(OBJETIVO="$OBJETIVO" python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timezone
+          from pathlib import Path
+
+          if os.environ['EVENTO'] == 'workflow_dispatch':
+              print('actualizar=true')
+          elif not os.environ.get('OBJETIVO'):
+              print('actualizar=false')
+          else:
+              objetivo = int(os.environ['OBJETIVO'])
+              ruta = Path('datos/historico.json')
+              if not ruta.exists():
+                  print('actualizar=true')
+              else:
+                  try:
+                      texto = ruta.read_text(encoding='utf-8')
+                      ultima = datetime.fromisoformat(
+                          json.loads(texto).get('actualizado', '').replace('Z', '+00:00'))
+                      if ultima.tzinfo is None:
+                          ultima = ultima.replace(tzinfo=timezone.utc)
+                      print('actualizar=true' if ultima.timestamp() < objetivo else 'actualizar=false')
+                  except Exception:
+                      print('actualizar=true')
+          PY
+          )
+          echo "$DECISION"
+          echo "$DECISION" >> "$GITHUB_OUTPUT"
+          if [ "$DECISION" = "actualizar=false" ]; then
+            echo "La última actualización fue reciente; se omite esta ejecución."
             exit 0
           fi
-          echo "Son las $HORA en España: actualizando."
           python actualizar_noticias.py
 
       - name: Guardar los cambios en el repositorio
+        if: steps.descargar.outputs.actualizar == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
