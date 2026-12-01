@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-11-30T12:30:24.338911+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-01T03:57:53.584057+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-11-30T12:22:54.998657+00:00",
+  "actualizado": "2026-12-01T03:46:36.945361+00:00",
   "actualizacion_hoy": true,
-  "noticias": 587,
-  "con_imagen": 587,
+  "noticias": 611,
+  "con_imagen": 611,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 587,
+  "paginas": 611,
   "enlaces": {
-    "total": 587,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 611,
+    "fallidos": 172,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/1-107-000-euros-18-programas-y-11-entidades-el-gobierno-de-n-d8d4c92bc8f.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/abascal-advierte-a-feij-o-contra-la-tentaci-n-de-ser-inves-n-5a7a17f4350.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/al-menos-ocho-muertos-en-embarcaci-n-de-migrantes-frente-a-n-40ffcb1aba2.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/alaves-shock-real-madrid-as-bellingham-sent-off-for-diving-n-227dfcbc7d8.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-crece-dos-d-cimas-por-encima-de-espa-a-y-diez-ve-n-18008391375.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "172 de 611 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/1-107-000-euros-18-programas-y-11-entidades-el-gobierno-de-n-d8d4c92bc8f.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/abascal-advierte-a-feij-o-contra-la-tentaci-n-de-ser-inves-n-5a7a17f4350.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/al-menos-ocho-muertos-en-embarcaci-n-de-migrantes-frente-a-n-40ffcb1aba2.html: HTTP 404']"
+  ],
   "avisos": []
 }
