@@ -1,17 +1,17 @@
 {
-  "revisado": "2026-12-05T11:45:25.976347+00:00",
+  "revisado": "2026-12-05T20:19:54.472994+00:00",
   "resultado": "ok",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-05T11:28:25.459988+00:00",
+  "actualizado": "2026-12-05T19:49:58.241361+00:00",
   "actualizacion_hoy": true,
-  "noticias": 579,
-  "con_imagen": 579,
+  "noticias": 601,
+  "con_imagen": 601,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 579,
+  "paginas": 601,
   "enlaces": {
-    "total": 579,
+    "total": 601,
     "fallidos": 0,
     "ejemplos": []
   },
