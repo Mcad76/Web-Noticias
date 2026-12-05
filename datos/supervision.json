@@ -1,32 +1,22 @@
 {
-  "revisado": "2026-12-05T02:31:31.492551+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-05T11:45:25.976347+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-05T02:23:46.790168+00:00",
+  "actualizado": "2026-12-05T11:28:25.459988+00:00",
   "actualizacion_hoy": true,
-  "noticias": 615,
-  "con_imagen": 615,
+  "noticias": 579,
+  "con_imagen": 579,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 615,
+  "paginas": 579,
   "enlaces": {
-    "total": 615,
-    "fallidos": 61,
-    "ejemplos": [
-      "https://mcad76.github.io/Web-Noticias/noticias/alianza-con-catalu-a-oportunidad-para-modernizar-el-campo-n-8c5dc73cf42.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-lidera-el-crecimiento-nacional-del-comercio-minoris-n-afbeb145698.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-se-juega-su-futuro-captar-inversiones-ya-no-basta-n-c4645f30e33.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/asturias-destina-1-67-millones-a-la-mejora-y-ampliaci-n-de-n-75df7223c8b.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/asturias-y-castilla-y-le-n-defiende-estrechar-alianzas-par-n-600c4527b52.html: HTTP 404"
-    ]
+    "total": 579,
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "61 de 615 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/alianza-con-catalu-a-oportunidad-para-modernizar-el-campo-n-8c5dc73cf42.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/arag-n-lidera-el-crecimiento-nacional-del-comercio-minoris-n-afbeb145698.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/arag-n-se-juega-su-futuro-captar-inversiones-ya-no-basta-n-c4645f30e33.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
