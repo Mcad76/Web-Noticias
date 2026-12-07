@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-06T20:21:33.021297+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-07T02:35:12.492577+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-06T18:29:29.524457+00:00",
+  "actualizado": "2026-12-07T02:27:00.866906+00:00",
   "actualizacion_hoy": true,
-  "noticias": 605,
-  "con_imagen": 605,
+  "noticias": 607,
+  "con_imagen": 607,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 605,
+  "paginas": 607,
   "enlaces": {
-    "total": 605,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 607,
+    "fallidos": 70,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/adelante-andaluc-a-se-convierte-en-uno-de-los-grandes-triu-n-ae301bd6eb4.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/agila-extremadura-para-volver-a-levantar-la-mirada-n-591b99de6fb.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-en-positivo-sociedad-empresa-y-libertad-n-2c8ae9e7692.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-existe-registra-248-enmiendas-por-130-millones-para-n-807ae2b0197.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-tendr-un-gimnasio-para-robots-neura-robotics-prev-a-n-0bb66d0de8b.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "70 de 607 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/adelante-andaluc-a-se-convierte-en-uno-de-los-grandes-triu-n-ae301bd6eb4.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/agila-extremadura-para-volver-a-levantar-la-mirada-n-591b99de6fb.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-en-positivo-sociedad-empresa-y-libertad-n-2c8ae9e7692.html: HTTP 404']"
+  ],
   "avisos": []
 }
