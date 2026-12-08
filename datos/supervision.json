@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-07T13:04:56.543839+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-08T03:03:27.034954+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-07T09:23:34.632001+00:00",
+  "actualizado": "2026-12-08T02:54:57.645946+00:00",
   "actualizacion_hoy": true,
-  "noticias": 574,
-  "con_imagen": 574,
+  "noticias": 627,
+  "con_imagen": 627,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 574,
+  "paginas": 627,
   "enlaces": {
-    "total": 574,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 627,
+    "fallidos": 146,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/adelante-andaluc-a-se-convierte-en-uno-de-los-grandes-triu-n-ae301bd6eb4.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/aemet-lanza-avisos-amarillos-para-cinco-islas-de-canarias-n-a58886ad85a.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-en-positivo-sociedad-empresa-y-libertad-n-2c8ae9e7692.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-proyecta-para-2027-el-mayor-presupuesto-de-su-histo-n-4ff6ea858a7.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arsenal-vs-real-madrid-is-even-more-important-now-than-it-n-4e8c9562a01.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "146 de 627 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/adelante-andaluc-a-se-convierte-en-uno-de-los-grandes-triu-n-ae301bd6eb4.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/aemet-lanza-avisos-amarillos-para-cinco-islas-de-canarias-n-a58886ad85a.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-en-positivo-sociedad-empresa-y-libertad-n-2c8ae9e7692.html: HTTP 404']"
+  ],
   "avisos": []
 }
