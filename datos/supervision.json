@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-08T14:12:34.488323+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-09T01:23:04.240795+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-08T09:40:55.456733+00:00",
+  "actualizado": "2026-12-09T01:15:34.208896+00:00",
   "actualizacion_hoy": true,
-  "noticias": 577,
-  "con_imagen": 577,
+  "noticias": 601,
+  "con_imagen": 601,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 577,
+  "paginas": 601,
   "enlaces": {
-    "total": 577,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 601,
+    "fallidos": 63,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/15-a-os-de-inconformismo-y-leyenda-estrella-galicia-0-0-ag-n-491b64a61c2.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-apuesta-por-la-tecnolog-a-a-trav-s-del-mayor-centro-n-787fe608cff.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arts-la-cultura-en-valenci-n-0e63e051783.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/as-es-el-circuito-de-barcelona-catalu-a-perfil-curvas-c-mo-n-17449b8a3b7.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/as-es-la-nueva-ley-de-tecnolog-a-de-andaluc-a-b-squeda-de-n-6e740df8020.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "63 de 601 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/15-a-os-de-inconformismo-y-leyenda-estrella-galicia-0-0-ag-n-491b64a61c2.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/arag-n-apuesta-por-la-tecnolog-a-a-trav-s-del-mayor-centro-n-787fe608cff.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/arts-la-cultura-en-valenci-n-0e63e051783.html: HTTP 404']"
+  ],
   "avisos": []
 }
