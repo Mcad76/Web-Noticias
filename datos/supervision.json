@@ -1,32 +1,22 @@
 {
-  "revisado": "2026-12-10T05:47:46.839849+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-10T22:26:00.833148+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-10T05:39:19.518695+00:00",
+  "actualizado": "2026-12-10T10:18:21.275785+00:00",
   "actualizacion_hoy": true,
-  "noticias": 623,
-  "con_imagen": 623,
+  "noticias": 613,
+  "con_imagen": 613,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 623,
+  "paginas": 613,
   "enlaces": {
-    "total": 623,
-    "fallidos": 104,
-    "ejemplos": [
-      "https://mcad76.github.io/Web-Noticias/noticias/5-000-euros-por-una-violaci-n-de-qu-dependen-las-indemniza-n-f9722c62c90.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/a-o-uno-despu-s-de-robe-lo-que-m-s-echo-de-menos-es-su-ami-n-ab4a979019e.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/abascal-quiere-sumar-el-gobierno-de-feij-o-al-futuro-eje-u-n-b8c21d8d0b0.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/adif-audita-todo-el-corredor-de-alta-velocidad-madrid-anda-n-e19123f4ded.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/afrontar-importantes-desaf-os-n-6666ce5b7c7.html: HTTP 404"
-    ]
+    "total": 613,
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "104 de 623 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/5-000-euros-por-una-violaci-n-de-qu-dependen-las-indemniza-n-f9722c62c90.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/a-o-uno-despu-s-de-robe-lo-que-m-s-echo-de-menos-es-su-ami-n-ab4a979019e.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/abascal-quiere-sumar-el-gobierno-de-feij-o-al-futuro-eje-u-n-b8c21d8d0b0.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
