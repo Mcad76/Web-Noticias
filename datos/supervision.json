@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-10T22:26:00.833148+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-11T12:08:27.244031+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-10T10:18:21.275785+00:00",
+  "actualizado": "2026-12-11T11:59:38.333723+00:00",
   "actualizacion_hoy": true,
-  "noticias": 613,
-  "con_imagen": 613,
+  "noticias": 623,
+  "con_imagen": 623,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 613,
+  "paginas": 623,
   "enlaces": {
-    "total": 613,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 623,
+    "fallidos": 195,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/a-espa-a-se-le-hace-una-monta-a-el-partido-contra-hungr-a-n-2c0ded14831.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/adelante-andaluc-a-y-chunta-descartan-ir-a-la-cumbre-de-la-n-4010e17967f.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/agua-y-resiliencia-clim-tica-como-hoja-de-ruta-qu-ser-a-de-n-c579819406c.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/al-menos-51-ultraderechistas-espa-oles-se-han-instruido-mi-n-62e807352c9.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/ana-kiro-pasi-n-y-morri-a-la-o-as-cantar-y-te-estremec-as-n-af733e18e67.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "195 de 623 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/a-espa-a-se-le-hace-una-monta-a-el-partido-contra-hungr-a-n-2c0ded14831.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/adelante-andaluc-a-y-chunta-descartan-ir-a-la-cumbre-de-la-n-4010e17967f.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/agua-y-resiliencia-clim-tica-como-hoja-de-ruta-qu-ser-a-de-n-c579819406c.html: HTTP 404']"
+  ],
   "avisos": []
 }
