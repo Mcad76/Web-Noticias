@@ -1,32 +1,22 @@
 {
-  "revisado": "2026-12-12T05:52:37.072696+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-12T21:58:16.033665+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-12T05:44:41.675860+00:00",
+  "actualizado": "2026-12-12T11:41:41.667737+00:00",
   "actualizacion_hoy": true,
-  "noticias": 617,
-  "con_imagen": 617,
+  "noticias": 554,
+  "con_imagen": 554,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 617,
+  "paginas": 554,
   "enlaces": {
-    "total": 617,
-    "fallidos": 97,
-    "ejemplos": [
-      "https://mcad76.github.io/Web-Noticias/noticias/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-pr-n-e1f770172f0.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/adi-s-maestro-buffett-n-d5f55c713b1.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/air-europa-suma-84-vuelos-extra-en-navidad-16-800-plazas-m-n-c19e9c54685.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-entrega-una-lista-de-deberes-a-feij-o-en-la-nuev-n-dfcd2f45ae6.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/antonio-luna-grupo-axium-en-ciberseguridad-muchas-peque-as-n-833dd1f056f.html: HTTP 404"
-    ]
+    "total": 554,
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "97 de 617 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-pr-n-e1f770172f0.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/adi-s-maestro-buffett-n-d5f55c713b1.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/air-europa-suma-84-vuelos-extra-en-navidad-16-800-plazas-m-n-c19e9c54685.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
