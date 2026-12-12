@@ -1,24 +1,24 @@
 {
-  "revisado": "2026-12-11T12:08:27.244031+00:00",
+  "revisado": "2026-12-12T05:52:37.072696+00:00",
   "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-11T11:59:38.333723+00:00",
+  "actualizado": "2026-12-12T05:44:41.675860+00:00",
   "actualizacion_hoy": true,
-  "noticias": 623,
-  "con_imagen": 623,
+  "noticias": 617,
+  "con_imagen": 617,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 623,
+  "paginas": 617,
   "enlaces": {
-    "total": 623,
-    "fallidos": 195,
+    "total": 617,
+    "fallidos": 97,
     "ejemplos": [
-      "https://mcad76.github.io/Web-Noticias/noticias/a-espa-a-se-le-hace-una-monta-a-el-partido-contra-hungr-a-n-2c0ded14831.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/adelante-andaluc-a-y-chunta-descartan-ir-a-la-cumbre-de-la-n-4010e17967f.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/agua-y-resiliencia-clim-tica-como-hoja-de-ruta-qu-ser-a-de-n-c579819406c.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/al-menos-51-ultraderechistas-espa-oles-se-han-instruido-mi-n-62e807352c9.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/ana-kiro-pasi-n-y-morri-a-la-o-as-cantar-y-te-estremec-as-n-af733e18e67.html: HTTP 404"
+      "https://mcad76.github.io/Web-Noticias/noticias/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-pr-n-e1f770172f0.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/adi-s-maestro-buffett-n-d5f55c713b1.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/air-europa-suma-84-vuelos-extra-en-navidad-16-800-plazas-m-n-c19e9c54685.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-entrega-una-lista-de-deberes-a-feij-o-en-la-nuev-n-dfcd2f45ae6.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/antonio-luna-grupo-axium-en-ciberseguridad-muchas-peque-as-n-833dd1f056f.html: HTTP 404"
     ]
   },
   "reparaciones": [
@@ -26,7 +26,7 @@
   ],
   "fallos_reparacion": [],
   "errores": [
-    "195 de 623 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/a-espa-a-se-le-hace-una-monta-a-el-partido-contra-hungr-a-n-2c0ded14831.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/adelante-andaluc-a-y-chunta-descartan-ir-a-la-cumbre-de-la-n-4010e17967f.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/agua-y-resiliencia-clim-tica-como-hoja-de-ruta-qu-ser-a-de-n-c579819406c.html: HTTP 404']"
+    "97 de 617 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/abascal-sopesa-sus-opciones-para-encajar-en-un-gobierno-pr-n-e1f770172f0.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/adi-s-maestro-buffett-n-d5f55c713b1.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/air-europa-suma-84-vuelos-extra-en-navidad-16-800-plazas-m-n-c19e9c54685.html: HTTP 404']"
   ],
   "avisos": []
 }
