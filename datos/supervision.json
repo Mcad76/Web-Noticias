@@ -1,24 +1,24 @@
 {
-  "revisado": "2026-12-13T09:42:33.102505+00:00",
+  "revisado": "2026-12-14T01:54:12.677365+00:00",
   "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-13T09:35:13.057419+00:00",
+  "actualizado": "2026-12-14T01:46:42.206969+00:00",
   "actualizacion_hoy": true,
-  "noticias": 624,
-  "con_imagen": 624,
+  "noticias": 541,
+  "con_imagen": 541,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 624,
+  "paginas": 541,
   "enlaces": {
-    "total": 624,
-    "fallidos": 184,
+    "total": 541,
+    "fallidos": 64,
     "ejemplos": [
-      "https://mcad76.github.io/Web-Noticias/noticias/abeng-zar-acusa-a-pp-y-vox-de-lanzar-solo-insultos-y-ruido-n-f62cbe7d7d3.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/adeyemi-armas-pizza-y-una-mystery-box-n-a3cb76dafe0.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/aemet-anticipa-cambios-en-las-temperaturas-para-este-domin-n-0db2aee1027.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-brinda-por-el-nuevo-futuro-de-la-fiesta-en-sus-p-n-976aa3da093.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-dar-luz-verde-en-octubre-a-la-ley-que-refuerza-l-n-441d9144cb2.html: HTTP 404"
+      "https://mcad76.github.io/Web-Noticias/noticias/alineaciones-de-real-sociedad-y-getafe-por-la-laliga-forma-n-3858aba95f9.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-forges-an-alliance-with-its-eight-provinces-to-m-n-4e50a5f54be.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/ant-nia-maria-perell-es-muy-importante-para-la-cultura-de-n-3bb5b8cb19b.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/antonio-gonz-lez-vi-itez-el-hombre-que-nunca-dej-de-pensar-n-0998cfbac0d.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-destinar-4-5-millones-de-euros-a-la-innovaci-n-empr-n-37b1827375d.html: HTTP 404"
     ]
   },
   "reparaciones": [
@@ -26,7 +26,7 @@
   ],
   "fallos_reparacion": [],
   "errores": [
-    "184 de 624 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/abeng-zar-acusa-a-pp-y-vox-de-lanzar-solo-insultos-y-ruido-n-f62cbe7d7d3.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/adeyemi-armas-pizza-y-una-mystery-box-n-a3cb76dafe0.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/aemet-anticipa-cambios-en-las-temperaturas-para-este-domin-n-0db2aee1027.html: HTTP 404']"
+    "64 de 541 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/alineaciones-de-real-sociedad-y-getafe-por-la-laliga-forma-n-3858aba95f9.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-forges-an-alliance-with-its-eight-provinces-to-m-n-4e50a5f54be.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/ant-nia-maria-perell-es-muy-importante-para-la-cultura-de-n-3bb5b8cb19b.html: HTTP 404']"
   ],
   "avisos": []
 }
