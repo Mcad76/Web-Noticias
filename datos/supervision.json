@@ -1,6 +1,6 @@
 {
-  "revisado": "2026-12-16T07:04:56.049508+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-16T17:53:38.230059+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
   "actualizado": "2026-12-16T06:56:57.086090+00:00",
@@ -12,21 +12,11 @@
   "paginas": 626,
   "enlaces": {
     "total": 626,
-    "fallidos": 195,
-    "ejemplos": [
-      "https://mcad76.github.io/Web-Noticias/noticias/51-proyectos-de-entidades-sociales-reciben-cerca-de-1-5-mi-n-7efc66563b4.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/ana-garriga-fil-loga-es-una-chaladura-que-vivamos-en-ese-p-n-3272048e2b4.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-accounts-for-one-in-every-three-euros-and-a-thir-n-dbd77c5a31c.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-celebra-la-generaci-n-del-27-con-actividades-de-n-498ca96d016.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-crece-dos-d-cimas-por-encima-de-espa-a-y-diez-ve-n-18008391375.html: HTTP 404"
-    ]
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "195 de 626 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/51-proyectos-de-entidades-sociales-reciben-cerca-de-1-5-mi-n-7efc66563b4.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/ana-garriga-fil-loga-es-una-chaladura-que-vivamos-en-ese-p-n-3272048e2b4.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-accounts-for-one-in-every-three-euros-and-a-thir-n-dbd77c5a31c.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
