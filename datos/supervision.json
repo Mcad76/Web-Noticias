@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-16T23:57:20.466214+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-17T05:45:29.413836+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-16T22:03:26.647282+00:00",
+  "actualizado": "2026-12-17T05:38:45.496473+00:00",
   "actualizacion_hoy": true,
-  "noticias": 619,
-  "con_imagen": 619,
+  "noticias": 606,
+  "con_imagen": 606,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 619,
+  "paginas": 606,
   "enlaces": {
-    "total": 619,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 606,
+    "fallidos": 100,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/50-a-os-de-historias-de-la-editorial-pre-textos-del-gesto-n-eb61b0a6444.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/a-qu-hora-es-el-reus-real-sociedad-horario-y-d-nde-ver-hoy-n-bc6af1570c8.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/agila-extremadura-para-volver-a-levantar-la-mirada-n-7c2634382d0.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-concentr-el-30-del-aumento-de-empresas-inscritas-n-be5ece2af6c.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-marca-el-paso-a-feij-o-moreno-bonilla-lanza-su-p-n-6378c6c36f6.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "100 de 606 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/50-a-os-de-historias-de-la-editorial-pre-textos-del-gesto-n-eb61b0a6444.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/a-qu-hora-es-el-reus-real-sociedad-horario-y-d-nde-ver-hoy-n-bc6af1570c8.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/agila-extremadura-para-volver-a-levantar-la-mirada-n-7c2634382d0.html: HTTP 404']"
+  ],
   "avisos": []
 }
