@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-17T22:44:25.631356+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-18T02:14:28.805407+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-17T16:15:04.376410+00:00",
+  "actualizado": "2026-12-18T02:06:31.763362+00:00",
   "actualizacion_hoy": true,
-  "noticias": 608,
-  "con_imagen": 608,
+  "noticias": 601,
+  "con_imagen": 601,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 608,
+  "paginas": 601,
   "enlaces": {
-    "total": 608,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 601,
+    "fallidos": 106,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-n-0b3423dbd88.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/aemet-activa-un-aviso-en-la-comunidad-valenciana-este-vier-n-435052629ca.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-m-s-y-mejor-industria-n-29315df06da.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-apuesta-por-la-tecnolog-a-a-trav-s-del-mayor-centro-n-787fe608cff.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-suma-16-nuevos-soletes-repsol-para-acertar-esta-sem-n-a6f84100b1f.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "106 de 601 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/a-bordo-del-primer-ave-madrid-sevilla-tras-la-tragedia-de-n-0b3423dbd88.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/aemet-activa-un-aviso-en-la-comunidad-valenciana-este-vier-n-435052629ca.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-m-s-y-mejor-industria-n-29315df06da.html: HTTP 404']"
+  ],
   "avisos": []
 }
