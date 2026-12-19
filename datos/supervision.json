@@ -1,32 +1,22 @@
 {
-  "revisado": "2026-12-19T05:03:11.916800+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-19T10:38:50.208565+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-19T04:55:34.744004+00:00",
+  "actualizado": "2026-12-19T07:24:24.718862+00:00",
   "actualizacion_hoy": true,
-  "noticias": 617,
-  "con_imagen": 617,
+  "noticias": 610,
+  "con_imagen": 610,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 617,
+  "paginas": 610,
   "enlaces": {
-    "total": 617,
-    "fallidos": 205,
-    "ejemplos": [
-      "https://mcad76.github.io/Web-Noticias/noticias/abascal-tiende-una-trampa-a-feij-o-en-europa-el-pp-no-pued-n-75577417921.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/acuerdo-estrat-gico-entre-calp-y-la-federaci-n-de-balonces-n-100b0022d01.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-accounts-for-one-in-every-three-euros-and-a-thir-n-dbd77c5a31c.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-conmemorar-el-centenario-de-la-generaci-n-del-27-n-6d432d4b9b4.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-m-s-y-mejor-industria-n-29315df06da.html: HTTP 404"
-    ]
+    "total": 610,
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "205 de 617 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/abascal-tiende-una-trampa-a-feij-o-en-europa-el-pp-no-pued-n-75577417921.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/acuerdo-estrat-gico-entre-calp-y-la-federaci-n-de-balonces-n-100b0022d01.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-accounts-for-one-in-every-three-euros-and-a-thir-n-dbd77c5a31c.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
