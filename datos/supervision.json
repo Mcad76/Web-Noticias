@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-19T22:56:45.592884+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-20T01:54:31.104439+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-19T18:03:16.107983+00:00",
+  "actualizado": "2026-12-20T01:48:13.197252+00:00",
   "actualizacion_hoy": true,
-  "noticias": 617,
-  "con_imagen": 617,
+  "noticias": 610,
+  "con_imagen": 610,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 617,
+  "paginas": 610,
   "enlaces": {
-    "total": 617,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 610,
+    "fallidos": 77,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/15-a-os-de-inconformismo-y-leyenda-estrella-galicia-0-0-ag-n-491b64a61c2.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/ainhoa-castellano-ceo-de-anasinf-ante-el-30-aniversario-de-n-6bcd626fed7.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-m-s-y-mejor-industria-n-29315df06da.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/ant-nia-maria-perell-es-muy-importante-para-la-cultura-de-n-3bb5b8cb19b.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-aspira-a-consolidarse-como-uno-de-los-grandes-polos-n-9bdff14b776.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "77 de 610 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/15-a-os-de-inconformismo-y-leyenda-estrella-galicia-0-0-ag-n-491b64a61c2.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/ainhoa-castellano-ceo-de-anasinf-ante-el-30-aniversario-de-n-6bcd626fed7.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-m-s-y-mejor-industria-n-29315df06da.html: HTTP 404']"
+  ],
   "avisos": []
 }
