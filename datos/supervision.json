@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-20T23:22:20.812509+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-21T05:24:53.770295+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-20T16:45:48.533954+00:00",
+  "actualizado": "2026-12-21T05:17:48.629534+00:00",
   "actualizacion_hoy": true,
-  "noticias": 607,
-  "con_imagen": 607,
+  "noticias": 619,
+  "con_imagen": 619,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 607,
+  "paginas": 619,
   "enlaces": {
-    "total": 607,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 619,
+    "fallidos": 127,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/15-a-os-de-inconformismo-y-leyenda-estrella-galicia-0-0-ag-n-491b64a61c2.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/42-meses-de-trabajo-y-26-2-millones-de-inversi-n-la-resign-n-8a0b7920533.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/alexander-arriola-ficha-por-yk-robotic-como-director-de-de-n-f219c132a93.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/amargo-cierre-de-a-o-para-el-deportivo-arag-n-n-b34bf4f1354.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-se-cuela-en-top-5-de-espa-a-en-adopci-n-empresar-n-0a0592ba77b.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "127 de 619 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/15-a-os-de-inconformismo-y-leyenda-estrella-galicia-0-0-ag-n-491b64a61c2.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/42-meses-de-trabajo-y-26-2-millones-de-inversi-n-la-resign-n-8a0b7920533.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/alexander-arriola-ficha-por-yk-robotic-como-director-de-de-n-f219c132a93.html: HTTP 404']"
+  ],
   "avisos": []
 }
