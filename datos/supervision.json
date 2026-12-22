@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-21T22:30:25.546640+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-22T03:58:56.379434+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-21T16:34:33.556558+00:00",
+  "actualizado": "2026-12-22T03:50:26.651711+00:00",
   "actualizacion_hoy": true,
-  "noticias": 624,
-  "con_imagen": 624,
+  "noticias": 618,
+  "con_imagen": 618,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 624,
+  "paginas": 618,
   "enlaces": {
-    "total": 624,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 618,
+    "fallidos": 111,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/25-000-profesionales-de-enfermer-a-comienzan-una-huelga-en-n-c81f2be41b8.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/aecim-y-la-comunidad-de-madrid-fortalecen-la-industria-de-n-0c78d50233d.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-y-sevilla-seguir-n-creciendo-en-2027-por-encima-n-b6f2c363134.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-aspira-a-consolidarse-como-uno-de-los-grandes-polos-n-9bdff14b776.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-se-compromete-a-impulsar-su-cultura-con-un-2-del-pr-n-72cf52fc85e.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "111 de 618 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/25-000-profesionales-de-enfermer-a-comienzan-una-huelga-en-n-c81f2be41b8.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/aecim-y-la-comunidad-de-madrid-fortalecen-la-industria-de-n-0c78d50233d.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-y-sevilla-seguir-n-creciendo-en-2027-por-encima-n-b6f2c363134.html: HTTP 404']"
+  ],
   "avisos": []
 }
