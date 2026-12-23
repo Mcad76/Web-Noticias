@@ -1,32 +1,22 @@
 {
-  "revisado": "2026-12-23T05:55:04.869016+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-23T13:34:56.127088+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-23T05:49:02.394829+00:00",
+  "actualizado": "2026-12-23T06:59:51.418337+00:00",
   "actualizacion_hoy": true,
-  "noticias": 601,
-  "con_imagen": 601,
+  "noticias": 600,
+  "con_imagen": 600,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 601,
+  "paginas": 600,
   "enlaces": {
-    "total": 601,
-    "fallidos": 117,
-    "ejemplos": [
-      "https://mcad76.github.io/Web-Noticias/noticias/20261222-la-junta-impulsa-la-transformaci-n-digital-de-159-n-13aab3c35fb.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/21-a-os-un-esca-o-de-vox-por-granada-y-estudiante-de-doble-n-4b1abec33e1.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/alicante-consigue-su-tercera-bandera-verde-consecutiva-y-s-n-50df4029b7b.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/ana-isabel-villar-mor-n-es-directora-del-centro-de-formaci-n-725bc498984.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-anuncia-su-primer-plan-de-la-industria-de-la-def-n-fe6d55b6366.html: HTTP 404"
-    ]
+    "total": 600,
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "117 de 601 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/20261222-la-junta-impulsa-la-transformaci-n-digital-de-159-n-13aab3c35fb.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/21-a-os-un-esca-o-de-vox-por-granada-y-estudiante-de-doble-n-4b1abec33e1.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/alicante-consigue-su-tercera-bandera-verde-consecutiva-y-s-n-50df4029b7b.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
