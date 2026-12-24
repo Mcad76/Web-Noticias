@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-23T19:53:39.053479+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-24T00:17:26.021168+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-23T14:45:31.985830+00:00",
+  "actualizado": "2026-12-24T00:10:51.174812+00:00",
   "actualizacion_hoy": true,
-  "noticias": 610,
-  "con_imagen": 610,
+  "noticias": 611,
+  "con_imagen": 611,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 610,
+  "paginas": 611,
   "enlaces": {
-    "total": 610,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 611,
+    "fallidos": 97,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/aecim-y-la-comunidad-de-madrid-fortalecen-la-industria-de-n-0c78d50233d.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/aemet-anuncia-una-nochebuena-y-navidad-con-cinco-grados-po-n-27c632d31e5.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/amargo-cierre-de-a-o-para-el-deportivo-arag-n-n-b34bf4f1354.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-ante-la-oportunidad-de-consolidar-una-gran-indus-n-07a93e32e77.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-avanza-firme-hacia-el-r-cord-hist-rico-de-export-n-c40a496d75a.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "97 de 611 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/aecim-y-la-comunidad-de-madrid-fortalecen-la-industria-de-n-0c78d50233d.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/aemet-anuncia-una-nochebuena-y-navidad-con-cinco-grados-po-n-27c632d31e5.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/amargo-cierre-de-a-o-para-el-deportivo-arag-n-n-b34bf4f1354.html: HTTP 404']"
+  ],
   "avisos": []
 }
