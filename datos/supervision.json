@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-24T21:14:46.211201+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-25T02:30:36.231083+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-24T16:07:14.181158+00:00",
+  "actualizado": "2026-12-25T02:24:46.076642+00:00",
   "actualizacion_hoy": true,
-  "noticias": 632,
-  "con_imagen": 632,
+  "noticias": 619,
+  "con_imagen": 619,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 632,
+  "paginas": 619,
   "enlaces": {
-    "total": 632,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 619,
+    "fallidos": 78,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/alfons-cornella-experto-en-innovaci-n-asturias-debe-dejar-n-e5876a137c0.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-anuncia-su-primer-plan-de-la-industria-de-la-def-n-fe6d55b6366.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-crece-dos-d-cimas-por-encima-de-espa-a-y-diez-ve-n-18008391375.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-ampl-a-su-oferta-de-ense-anzas-deportivas-con-una-t-n-b67b1be8a8e.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-apuesta-por-la-tecnolog-a-a-trav-s-del-mayor-centro-n-787fe608cff.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "78 de 619 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/alfons-cornella-experto-en-innovaci-n-asturias-debe-dejar-n-e5876a137c0.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-anuncia-su-primer-plan-de-la-industria-de-la-def-n-fe6d55b6366.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-crece-dos-d-cimas-por-encima-de-espa-a-y-diez-ve-n-18008391375.html: HTTP 404']"
+  ],
   "avisos": []
 }
