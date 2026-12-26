@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-25T22:44:31.736667+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-26T03:03:12.432350+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-25T17:00:42.100784+00:00",
+  "actualizado": "2026-12-26T02:53:40.175042+00:00",
   "actualizacion_hoy": true,
-  "noticias": 607,
-  "con_imagen": 607,
+  "noticias": 612,
+  "con_imagen": 612,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 607,
+  "paginas": 612,
   "enlaces": {
-    "total": 607,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 612,
+    "fallidos": 65,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/amargo-cierre-de-a-o-para-el-deportivo-arag-n-n-b34bf4f1354.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-avanza-firme-hacia-el-r-cord-hist-rico-de-export-n-c40a496d75a.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-m-s-y-mejor-industria-n-29315df06da.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-reduce-su-deuda-p-blica-2-6-puntos-por-debajo-de-n-57c42dc87fa.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/ane-s-nchez-senadora-navarra-de-frente-amplio-el-29-n-nos-n-db5890c6dec.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "65 de 612 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/amargo-cierre-de-a-o-para-el-deportivo-arag-n-n-b34bf4f1354.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-avanza-firme-hacia-el-r-cord-hist-rico-de-export-n-c40a496d75a.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-m-s-y-mejor-industria-n-29315df06da.html: HTTP 404']"
+  ],
   "avisos": []
 }
