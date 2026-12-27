@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-26T20:46:11.516393+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-27T00:40:56.082184+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-26T15:59:33.742922+00:00",
+  "actualizado": "2026-12-27T00:34:28.160334+00:00",
   "actualizacion_hoy": true,
-  "noticias": 624,
-  "con_imagen": 624,
+  "noticias": 623,
+  "con_imagen": 623,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 624,
+  "paginas": 623,
   "enlaces": {
-    "total": 624,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 623,
+    "fallidos": 76,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/a-to-garc-a-reneses-premiado-en-la-gala-del-deporte-c-ntab-n-d62319f1fb2.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/aemet-extiende-el-aviso-para-este-domingo-27-de-diciembre-n-ef845b50a3e.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/alexander-arriola-ficha-por-yk-robotic-como-director-de-de-n-f219c132a93.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-asumir-en-2026-la-coordinaci-n-del-consejo-de-depor-n-d94da77e05b.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-impulsa-su-industria-militar-con-el-nuevo-hub-de-de-n-ba64b1b9ea1.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "76 de 623 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/a-to-garc-a-reneses-premiado-en-la-gala-del-deporte-c-ntab-n-d62319f1fb2.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/aemet-extiende-el-aviso-para-este-domingo-27-de-diciembre-n-ef845b50a3e.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/alexander-arriola-ficha-por-yk-robotic-como-director-de-de-n-f219c132a93.html: HTTP 404']"
+  ],
   "avisos": []
 }
