@@ -1,32 +1,22 @@
 {
-  "revisado": "2026-12-28T06:08:30.397067+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-28T16:18:42.168892+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-28T05:59:26.980090+00:00",
+  "actualizado": "2026-12-28T13:52:32.949803+00:00",
   "actualizacion_hoy": true,
-  "noticias": 639,
-  "con_imagen": 639,
+  "noticias": 620,
+  "con_imagen": 620,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 639,
+  "paginas": 620,
   "enlaces": {
-    "total": 639,
-    "fallidos": 143,
-    "ejemplos": [
-      "https://mcad76.github.io/Web-Noticias/noticias/1-093-personas-participan-en-15-actividades-en-territorios-n-4181e79b1c8.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/aemet-ya-contempla-el-regreso-de-las-lluvias-a-la-comunida-n-48927a54283.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/aquel-abrazo-de-donnarumma-estos-pases-alocados-n-02692cbaf49.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-asumir-en-2026-la-coordinaci-n-del-consejo-de-depor-n-d94da77e05b.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/arag-n-impulsa-su-industria-militar-con-el-nuevo-hub-de-de-n-ba64b1b9ea1.html: HTTP 404"
-    ]
+    "total": 620,
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "143 de 639 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/1-093-personas-participan-en-15-actividades-en-territorios-n-4181e79b1c8.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/aemet-ya-contempla-el-regreso-de-las-lluvias-a-la-comunida-n-48927a54283.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/aquel-abrazo-de-donnarumma-estos-pases-alocados-n-02692cbaf49.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
