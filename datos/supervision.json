@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-29T22:40:33.868603+00:00",
-  "resultado": "ok",
+  "revisado": "2026-12-30T03:37:14.187927+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-29T14:29:10.208558+00:00",
+  "actualizado": "2026-12-30T03:27:02.012339+00:00",
   "actualizacion_hoy": true,
-  "noticias": 625,
-  "con_imagen": 625,
+  "noticias": 610,
+  "con_imagen": 610,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 625,
+  "paginas": 610,
   "enlaces": {
-    "total": 625,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 610,
+    "fallidos": 77,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/aemet-confirma-la-entrada-de-aire-polar-el-desplome-de-las-n-5fa9fa7801b.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/alhama-de-murcia-despide-la-competici-n-regional-en-pista-n-21f852a4009.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-2027-crecer-ya-no-ser-suficiente-n-e62af9b9b26.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-cierra-2026-con-718-espect-culos-taurinos-tras-r-n-fd61472c523.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-confirma-un-secreto-a-voces-tendr-un-plan-para-d-n-a0cbdf733d8.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "77 de 610 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/aemet-confirma-la-entrada-de-aire-polar-el-desplome-de-las-n-5fa9fa7801b.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/alhama-de-murcia-despide-la-competici-n-regional-en-pista-n-21f852a4009.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-2027-crecer-ya-no-ser-suficiente-n-e62af9b9b26.html: HTTP 404']"
+  ],
   "avisos": []
 }
