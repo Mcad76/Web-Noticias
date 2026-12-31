@@ -1,32 +1,22 @@
 {
-  "revisado": "2026-12-31T01:05:15.678100+00:00",
-  "resultado": "error",
+  "revisado": "2026-12-31T07:53:31.757637+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-31T00:59:20.019011+00:00",
+  "actualizado": "2026-12-31T07:39:01.225253+00:00",
   "actualizacion_hoy": true,
-  "noticias": 623,
-  "con_imagen": 623,
+  "noticias": 565,
+  "con_imagen": 565,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 623,
+  "paginas": 565,
   "enlaces": {
-    "total": 623,
-    "fallidos": 71,
-    "ejemplos": [
-      "https://mcad76.github.io/Web-Noticias/noticias/a-qu-se-destinan-los-fondos-europeos-en-canarias-los-casi-n-5155e3e104b.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/adelante-andaluc-a-se-estrena-en-el-congreso-dando-plant-n-n-e90777ed4e0.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/alexander-arriola-ficha-por-yk-robotic-como-director-de-de-n-f219c132a93.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/an-lisis-de-ajedrez-lo-m-s-espectacular-de-carlsen-en-esta-n-a1fe2fd4003.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-confirma-un-secreto-a-voces-tendr-un-plan-para-d-n-a0cbdf733d8.html: HTTP 404"
-    ]
+    "total": 565,
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "71 de 623 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/a-qu-se-destinan-los-fondos-europeos-en-canarias-los-casi-n-5155e3e104b.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/adelante-andaluc-a-se-estrena-en-el-congreso-dando-plant-n-n-e90777ed4e0.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/alexander-arriola-ficha-por-yk-robotic-como-director-de-de-n-f219c132a93.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
