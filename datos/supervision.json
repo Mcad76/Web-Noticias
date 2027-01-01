@@ -1,22 +1,32 @@
 {
-  "revisado": "2026-12-31T22:37:05.623209+00:00",
-  "resultado": "ok",
+  "revisado": "2027-01-01T03:49:04.674944+00:00",
+  "resultado": "error",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2026-12-31T15:56:51.011174+00:00",
+  "actualizado": "2027-01-01T03:43:45.306802+00:00",
   "actualizacion_hoy": true,
-  "noticias": 615,
-  "con_imagen": 615,
+  "noticias": 594,
+  "con_imagen": 594,
   "sin_imagen": 0,
   "imagenes_ausentes": 0,
-  "paginas": 615,
+  "paginas": 594,
   "enlaces": {
-    "total": 615,
-    "fallidos": 0,
-    "ejemplos": []
+    "total": 594,
+    "fallidos": 67,
+    "ejemplos": [
+      "https://mcad76.github.io/Web-Noticias/noticias/actualidad-pol-tica-en-directo-traspaso-de-poderes-acuerdo-n-432954c10d6.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/an-lisis-pol-tico-2027-el-a-o-que-cambiar-el-mapa-pol-tico-n-4c531cb1b66.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-acoge-la-selecci-n-del-equipo-espa-ol-de-taekwon-n-668338b0b24.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/andr-s-pazos-director-general-de-alexa-en-espa-a-no-hace-f-n-743b5b9b23d.html: HTTP 404",
+      "https://mcad76.github.io/Web-Noticias/noticias/as-es-el-mayor-parque-de-atracciones-de-galicia-una-altern-n-db657ae29f6.html: HTTP 404"
+    ]
   },
-  "reparaciones": [],
+  "reparaciones": [
+    "actualización completa ejecutada"
+  ],
   "fallos_reparacion": [],
-  "errores": [],
+  "errores": [
+    "67 de 594 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/actualidad-pol-tica-en-directo-traspaso-de-poderes-acuerdo-n-432954c10d6.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/an-lisis-pol-tico-2027-el-a-o-que-cambiar-el-mapa-pol-tico-n-4c531cb1b66.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-acoge-la-selecci-n-del-equipo-espa-ol-de-taekwon-n-668338b0b24.html: HTTP 404']"
+  ],
   "avisos": []
 }
