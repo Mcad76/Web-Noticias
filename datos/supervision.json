@@ -1,9 +1,9 @@
 {
-  "revisado": "2027-01-02T02:03:58.797794+00:00",
-  "resultado": "error",
+  "revisado": "2027-01-02T09:00:13.824630+00:00",
+  "resultado": "ok",
   "reparado": false,
   "portal": "Tu Vecina Cotilla",
-  "actualizado": "2027-01-02T01:55:33.370723+00:00",
+  "actualizado": "2027-01-02T07:27:36.485159+00:00",
   "actualizacion_hoy": true,
   "noticias": 617,
   "con_imagen": 617,
@@ -12,21 +12,11 @@
   "paginas": 617,
   "enlaces": {
     "total": 617,
-    "fallidos": 69,
-    "ejemplos": [
-      "https://mcad76.github.io/Web-Noticias/noticias/2026-el-a-o-en-que-canarias-abri-nuevas-puertas-a-la-cultu-n-73b572e7e82.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/20261223-caravana-de-cine-2026-cierra-su-ruta-en-extremadu-n-d46f0614482.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/a-o-2027-la-independencia-de-catalu-a-que-siempre-est-a-pu-n-f48c90c0b2f.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-ante-la-oportunidad-de-consolidar-una-gran-indus-n-f7970a9efe6.html: HTTP 404",
-      "https://mcad76.github.io/Web-Noticias/noticias/andaluc-a-se-vuelca-en-el-centenario-de-la-generaci-n-del-n-edd6589d944.html: HTTP 404"
-    ]
+    "fallidos": 0,
+    "ejemplos": []
   },
-  "reparaciones": [
-    "actualización completa ejecutada"
-  ],
+  "reparaciones": [],
   "fallos_reparacion": [],
-  "errores": [
-    "69 de 617 enlaces fallan: ['https://mcad76.github.io/Web-Noticias/noticias/2026-el-a-o-en-que-canarias-abri-nuevas-puertas-a-la-cultu-n-73b572e7e82.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/20261223-caravana-de-cine-2026-cierra-su-ruta-en-extremadu-n-d46f0614482.html: HTTP 404', 'https://mcad76.github.io/Web-Noticias/noticias/a-o-2027-la-independencia-de-catalu-a-que-siempre-est-a-pu-n-f48c90c0b2f.html: HTTP 404']"
-  ],
+  "errores": [],
   "avisos": []
 }
